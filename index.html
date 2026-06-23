@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+
+  <title data-i18n="home.meta.title">mifu-dev</title>
+  <meta name="description" data-i18n-attr="content:home.meta.description" content="mifu-dev entwickelt moderne, leichte und nutzerfreundliche Apps für Alltag, Organisation und Unterhaltung." />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+
+  <script>window.PAGE_CONFIG = { base: '', privacyUrl: 'datenschutz.html' };</script>
+</head>
+
+<body>
+<div id="site-nav"></div>
+
+<main id="main-content">
+
+  <section class="hero">
+    <div class="badge" data-i18n="home.hero.badge">Mobile Apps & Software</div>
+    <h1 data-i18n-html="home.hero.title">Simple apps.<br>Clean design.</h1>
+    <p data-i18n="home.hero.desc">
+      mifu-dev entwickelt moderne, leichte und nutzerfreundliche Apps
+      für Alltag, Organisation und Unterhaltung.
+    </p>
+  </section>
+
+  <section class="cards-section" id="apps">
+    <div class="cards-title">
+      <div>
+        <h2 data-i18n="home.apps.title">Apps</h2>
+      </div>
+      <p data-i18n="home.apps.subtitle">
+        Wische, ziehe oder scrolle durch die Apps. Die App in der Mitte
+        bleibt automatisch im Fokus.
+      </p>
+    </div>
+
+    <div class="carousel-wrapper">
+      <div class="app-slider" id="appSlider">
+
+        <article class="app-card">
+          <div>
+            <img class="app-icon" src="assets/img/icon-my-pet-control.png" alt="My Pet Control Icon" />
+            <h3>My Pet Control</h3>
+            <p data-i18n="home.apps.mpc.desc">Verwaltung für Haustiere, Termine, Gesundheit, Gewicht, Impfungen und wichtige Kontakte.</p>
+          </div>
+          <div class="card-links">
+            <a class="btn" href="my-pet-control/index.html" data-i18n="home.apps.view">App ansehen</a>
+            <a class="btn secondary" href="my-pet-control/privacy.html" data-i18n="home.apps.privacy">Datenschutz</a>
+            <a class="btn secondary" href="support.html" data-i18n="home.apps.support">Support</a>
+          </div>
+        </article>
+
+        <article class="app-card coming-soon">
+          <span class="coming-soon-badge" data-i18n="home.apps.coming_soon">Bald verfügbar</span>
+          <div>
+            <img class="app-icon" src="assets/img/icon-my-grow-control.png" alt="My Grow Control Icon" />
+            <h3>My Grow Control</h3>
+            <p data-i18n="home.apps.mgc.desc">Pflanzen, Grows, Pflege, Phasen, Notizen und Fortschritt übersichtlich dokumentieren.</p>
+          </div>
+        </article>
+
+        <article class="app-card coming-soon">
+          <span class="coming-soon-badge" data-i18n="home.apps.coming_soon">Bald verfügbar</span>
+          <div>
+            <img class="app-icon" src="assets/img/icon-the-real-you.png" alt="The Real You Icon" />
+            <h3>The Real You</h3>
+            <p data-i18n="home.apps.try.desc">Persönlichkeitstests mit modernen Auswertungen, lokaler Speicherung und einfacher Bedienung.</p>
+          </div>
+        </article>
+
+        <article class="app-card coming-soon">
+          <span class="coming-soon-badge" data-i18n="home.apps.coming_soon">Bald verfügbar</span>
+          <div>
+            <img class="app-icon" src="assets/img/icon-social-sabotage.png" alt="Social Sabotage Icon" />
+            <h3>Social Sabotage</h3>
+            <p data-i18n="home.apps.ss.desc">Ein modernes Partyspiel mit geheimen Aufgaben, Spaß, Interaktion und chaotischen Momenten.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-arrow" id="prevBtn" data-i18n-attr="aria-label:home.slider.prev" aria-label="Vorherige App">&#8592;</button>
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" data-index="0" aria-label="My Pet Control"></button>
+        <button class="dot" data-index="1" aria-label="My Grow Control"></button>
+        <button class="dot" data-index="2" aria-label="The Real You"></button>
+        <button class="dot" data-index="3" aria-label="Social Sabotage"></button>
+      </div>
+      <button class="slider-arrow" id="nextBtn" data-i18n-attr="aria-label:home.slider.next" aria-label="Nächste App">&#8594;</button>
+    </div>
+  </section>
+
+  <section class="info section">
+    <div class="container">
+      <div class="info-grid">
+
+        <div class="info-box">
+          <h3 data-i18n="home.info.privacy.title">Datenschutz</h3>
+          <p data-i18n="home.info.privacy.desc">Alle Datenschutzinformationen der Apps sind zentral erreichbar.</p>
+        </div>
+
+        <div class="info-box">
+          <h3 data-i18n="home.info.support.title">Support</h3>
+          <p data-i18n="home.info.support.desc">Kontaktmöglichkeiten für Fragen, Hilfe und App-Support.</p>
+        </div>
+
+        <div class="info-box">
+          <h3 data-i18n="home.info.legal.title">Legal</h3>
+          <p data-i18n="home.info.legal.desc">Impressum und rechtliche Informationen übersichtlich gebündelt.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/locales/de.js"></script>
+<script src="assets/locales/en.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/slider.js" defer></script>
+
+</body>
+</html>
