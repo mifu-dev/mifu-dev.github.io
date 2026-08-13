@@ -10,8 +10,18 @@ const LANGUAGES = {
 };
 
 function detectLang() {
+  // 1. Expliziter ?lang-Parameter (z. B. aus der App verlinkt) hat Vorrang.
+  try {
+    const param = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+    if (LANGUAGES[param]) {
+      localStorage.setItem('lang', param);
+      return param;
+    }
+  } catch (e) {}
+  // 2. Zuvor manuell gewählte Sprache.
   const stored = localStorage.getItem('lang');
   if (stored && LANGUAGES[stored]) return stored;
+  // 3. Browsersprache, sonst Englisch als Fallback.
   const browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
   return LANGUAGES[browser] ? browser : 'en';
 }
@@ -54,7 +64,9 @@ function buildLangSelect(currentLang) {
 }
 
 const lang = detectLang();
-const localeData = window['LOCALES_' + lang.toUpperCase()];
+// Fällt auf Englisch zurück, falls die gewählte Locale (noch) nicht geladen ist –
+// so bleibt die Seite nie halb leer.
+const localeData = window['LOCALES_' + lang.toUpperCase()] || window.LOCALES_EN;
 
 if (localeData) {
   applyTranslations(localeData);
