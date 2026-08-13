@@ -15,13 +15,12 @@ Website für mifu-dev – gebaut mit HTML, CSS und vanilla JavaScript, gehostet 
 Jede App hat eine eigene Unterseite mit Beschreibung und Datenschutzerklärung:
 
 - `my-pet-control/`
-- `my-grow-control/`
-- `the-real-you/`
-- `social-sabotage/`
+- `my-subscription-control/`
+- `my-grow-control/` (Bald verfügbar)
 
 ## Technik
 
 - Kein Framework, kein Build-Tool
-- i18n: Deutsch & Englisch via `assets/locales/`
+- i18n: Deutsch, Englisch, Spanisch & Französisch via `assets/locales/` (Fallback: Englisch)
 - Zentrales Nav/Footer: `assets/js/components.js`
 - Theme (Hell/Dunkel) & Sprachauswahl in `localStorage`

@@ -5,13 +5,15 @@
 const LANGUAGES = {
   de: 'Deutsch',
   en: 'English',
+  es: 'Español',
+  fr: 'Français',
 };
 
 function detectLang() {
   const stored = localStorage.getItem('lang');
   if (stored && LANGUAGES[stored]) return stored;
-  const browser = (navigator.language || 'de').slice(0, 2).toLowerCase();
-  return LANGUAGES[browser] ? browser : 'de';
+  const browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  return LANGUAGES[browser] ? browser : 'en';
 }
 
 function applyTranslations(locale) {
